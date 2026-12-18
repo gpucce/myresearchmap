@@ -7,38 +7,53 @@
 #   papers   the keys of its papers (from papers.yaml)
 #   also     optional, with layout: overlap only: papers from another theme that belong here too
 #
-# layout: bubbles (the default) draws each theme as its own bubble.
-#         overlap draws two or three themes as overlapping circles. A paper listed under also: of a
-#         second theme sits where the two circles overlap; its home theme (where it is under papers:)
-#         sets its color. See examples/overlap-themes.yaml.
-# timeline: switch (the default): Map and Timeline links swap the two views.
-#           beside: on a wide screen, the map and the timeline sit side by side.
-layout: bubbles
+# layout: bubbles
 timeline: switch
 
 themes:
-  - name: Survey methods
-    color: '#0b4f6c'
-    papers: [placeholder2026satisficing, placeholder2025weighting, placeholder2024nonresponse, placeholder2023list,
-             placeholder2021mode, placeholder2019attention, placeholder2017panel, placeholder2015social]
-  - name: Elections and turnout
-    color: '#5f8a3a'
-    papers: [placeholder2026mail, placeholder2025registration, placeholder2024polling, placeholder2022validated,
-             placeholder2020wait, placeholder2018reminders, placeholder2016local]
-  - name: Climate opinion
+  - name: Machine-generated text detection
     color: '#c2563f'
-    papers: [placeholder2026heat, placeholder2025carbon, placeholder2024weather, placeholder2023trust, placeholder2021local,
-             placeholder2019measuring]
+    papers: [wang2026humanlike, puccetti2026aiact, pedrotti2025stress, wang2025genai, esuli2024gpt,
+             puccetti2024contentfarms, wang2024semeval, wang2024m4gt]
+  - name: Evaluating language models
+    color: '#0b4f6c'
+    papers: [cassese2027encyclopedic, negi2026gsm, nissim2026italian, puccetti2025invalsi, puccetti2025ladders,
+             puccetti2024calamitainvalsi, puccetti2024abricot]
+  - name: Inside language models
+    color: '#7a4f9a'
+    papers: [nezhurina2025scaling, moroni2025vocab, puccetti2022outlier, puccetti2021bert]
+  - name: Historical and classical languages
+    color: '#b08a2e'
+    papers: [toyin2026gretino, cassese2025diacu]
+  - name: Patents and applied NLP
+    color: '#5f8a3a'
+    papers: [condomtibau2026open, giordano2023inventive, puccetti2023technology, puccetti2023multifake,
+             puccetti2021patents, puccetti2020prelearn]
 
 # Links come from the words papers share. Fix them by hand where the words mislead (all optional).
 #
 # cut: links to leave out, because two papers share words but not a topic
 cut:
-  - [placeholder2018reminders, placeholder2021local]      # both say "local", nothing more
+  - [wang2026humanlike, negi2026gsm]              # both say "human" and "prompting", nothing more
+  - [nezhurina2025scaling, toyin2026gretino]      # "retrieval" and "contrastive", different topics
+  - [nissim2026italian, giordano2023inventive]    # "natural language processing" only
+  - [puccetti2026aiact, toyin2026gretino]         # "texts" and "systems" only
+  - [wang2026humanlike, nezhurina2025scaling]     # "datasets" and "accuracy" only
+  - [wang2024m4gt, puccetti2025ladders]           # "word" and "benchmark" only
+  - [puccetti2026aiact, puccetti2023technology]   # "texts" only
+  - [puccetti2024contentfarms, cassese2025diacu]  # "dataset" and "texts" only
+  - [puccetti2024abricot, puccetti2020prelearn]   # "challenge" only
+  - [nezhurina2025scaling, condomtibau2026open]   # "open" only
+  - [nezhurina2025scaling, puccetti2023multifake] # "captioning" only
+  - [cassese2025diacu, puccetti2023multifake]     # "training set" only
 
 # add: links to add, because two papers belong together though their words differ: [paper, paper, why]
 add:
-  - [placeholder2017panel, placeholder2022validated, measuring turnout in surveys]
+  - [giordano2023inventive, puccetti2023technology, information extraction from patents]
 
 # ignore_words: words so common in your field that they say nothing about topic
-ignore_words: [survey, surveys, respondents, effects, people]
+ignore_words: [language, languages, model, models, large, llms, llm, task, tasks, results, paper, work, approach,
+               better, different, various, overall, recent, offers, clearly, unlike, experiments, analysis,
+               comprehensive, method, methods, time, test, case, maintaining, report, features, design,
+               https, github, com, available, novel, like, need, implications, space, context, properties,
+               conclusions]
