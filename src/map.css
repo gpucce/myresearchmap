@@ -22,13 +22,13 @@
 .rmap-node:focus-visible circle { stroke-width: 4; }
 .rmap-label { font-size: 13.5px; font-weight: 600; text-anchor: middle; paint-order: stroke; stroke: #fff; stroke-width: 5px; stroke-linejoin: round; transition: opacity .4s; cursor: pointer; }
 .rmap-label:hover { text-decoration: underline; text-underline-offset: 3px; }
-.rmap-halo { fill-opacity: .09; cursor: pointer; transition: fill-opacity .2s, opacity .4s; }
-.rmap-halo:hover { fill-opacity: .17; }
+.rmap-halo { fill-opacity: .2; cursor: pointer; transition: fill-opacity .2s, opacity .4s; }
+.rmap-halo:hover { fill-opacity: .27; }
 .rmap-halo { stroke-opacity: 0; }
 /* layout: overlap: each circle drawn with a thin edge, so the overlaps read */
-.rmap-venn .rmap-halo { fill-opacity: .1; stroke-opacity: .35; stroke-width: 1.2; }
-.rmap-venn .rmap-halo:hover { fill-opacity: .17; }
-.rmap-halo.rmap-held, .rmap-venn .rmap-halo.rmap-held { fill-opacity: .22; }
+.rmap-venn .rmap-halo { fill-opacity: .2; stroke-opacity: .35; stroke-width: 1.2; }
+.rmap-venn .rmap-halo:hover { fill-opacity: .27; }
+.rmap-halo.rmap-held, .rmap-venn .rmap-halo.rmap-held { fill-opacity: .33; }
 .rmap-svg.rmap-grabbing, .rmap-svg.rmap-grabbing * { cursor: grabbing !important; -webkit-user-select: none; user-select: none; }
 /* the year a published paper first came out (posted:), shown on the timeline while you point at it */
 .rmap-ghost { pointer-events: none; }
